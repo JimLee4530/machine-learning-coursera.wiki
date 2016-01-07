@@ -1,4 +1,3 @@
-# machine-learning-coursera
 
 ## machine-learning-homework-coursera-ex1
 
