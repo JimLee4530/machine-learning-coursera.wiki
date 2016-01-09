@@ -24,3 +24,19 @@
 
 ###costFunctionReg
 在对X进行正则化的时候，需要知道θ0对应的x1的值都为1，不需要进行正则化，所以在算正则化的时候不需要加入θ0。
+
+##chine-learning-homework-coursera-ex2
+
+###ex3_Part1:loading and visualizing data
+`rand_indices = randperm(m);% 得到一个1到m随机排列的1×m的行列式
+
+sel = X(rand_indices(1:100),:);% 因为rand_indices(1:100)是1:m随机的100个数，所以sel从X中随机取出100个训练样本。
+
+displayData(sel);%调用displayData()函数，画出样本.`
+
+###IrCostFunction
+
+写出代码并不难，难在你要清楚为什么这样写代码，ex3的pdf中Vectorizing Logistic Regression 那小节的矩阵公式的推导是核心，要理解了才能写出了不需要循环的代码，提高运行效率。
+
+###predictOneVsAll
+One-Vs-All中sigmoid函数的含义是用数学语言表达为P(y=i|X;θ).
